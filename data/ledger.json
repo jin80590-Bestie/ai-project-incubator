@@ -1,0 +1,8 @@
+{
+  "credits": [
+    {"id": "c1", "partner_wallet": "0xabc...", "amount": 10, "issue_date": "2026-03-01T10:00:00Z", "status": "pending"},
+    {"id": "c2", "partner_wallet": "0xdef...", "amount": 5, "issue_date": "2026-03-20T12:00:00Z", "status": "pending"},
+    {"id": "c3", "partner_wallet": "0xghi...", "amount": 20, "issue_date": "2026-01-15T08:00:00Z", "status": "pending"},
+    {"id": "c4", "partner_wallet": "0xjkl...", "amount": 12, "issue_date": "2026-03-22T14:30:00Z", "status": "redeemed"}
+  ]
+}
